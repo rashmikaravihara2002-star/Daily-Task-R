@@ -1,0 +1,11 @@
+{
+  "name": "daily-task-manager",
+  "version": "1.0.0",
+  "description": "Monorepo for the Task Management Web Application",
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "backend": "npm run dev --prefix backend",
+    "frontend": "npm run dev --prefix frontend",
+    "dev": "npx concurrently --kill-others \"npm run backend\" \"npm run frontend\""
+  }
+}
